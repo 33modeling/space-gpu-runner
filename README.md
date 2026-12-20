@@ -1,5 +1,7 @@
 # 🚀 SPACE Multi-Site GPU Auto-Allocator & Admin Run-Approval Server (`space-gpu-runner`)
 
+> **에이전트 작업 안내** · 수정 전 [AGENTS.md](./AGENTS.md)를 먼저 읽고 작업할 하위 폴더의 지침도 확인하세요. 자동으로 읽지 않는 도구에서는 첫 요청에 `저장소 루트의 AGENTS.md와 작업 경로의 하위 지침을 먼저 읽고 진행해.`를 덧붙이세요.
+
 **SPACE 멀티 사이트 클러스터(`SPACE N9 · NVIDIA H100` 및 `SPACE N6 · NVIDIA A100`)** 를 통합 모니터링하여 **목표 가동 워커(`minConcurrentRuns`) 및 목표 Pending 대기열(`targetPendingRuns`) 자동 할당·보충**, **Group Volume(`/group-volume`) 스크립트 자동 실행·동기화**, **Group Admin 전용 `/run-approval` 실시간 무인 자동 승인**, 그리고 **특정 워커 슬롯 즉시 Kill(`🛑`) / 영구 삭제(`🗑️ -1`)** 까지 전 과정을 자동화하는 무의존성(Zero-Dependency) Node.js 웹서버 및 관제 대시보드입니다.
 
 ---
