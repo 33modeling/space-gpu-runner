@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="label" width="1000" height="870" viewBox="0 0 1000 870" font-family="DejaVu Sans Mono, Noto Sans CJK KR, monospace"><title id="label">space-gpu-runner · 유지보수 점검</title><rect width="100%" height="100%" rx="12" fill="#f4f8fa"/>
+<text x="28" y="40" fill="#152f45" font-size="23" font-weight="650">space-gpu-runner</text>
+<text x="797" y="39" fill="#425e70" font-size="17" font-weight="450">Git / f6928f7521</text>
+<path d="M28 60L972 60" stroke="#b8ccd5" stroke-width="1.8"/>
+<text x="28" y="94" fill="#05635d" font-size="16" font-weight="650">01</text>
+<text x="75" y="94" fill="#152f45" font-size="19" font-weight="650">입출력 관련 코드 위치</text>
+<rect x="28" y="111" width="226" height="96" rx="6" fill="#deeeef"/>
+<text x="40" y="136" fill="#05635d" font-size="15" font-weight="650">입력</text>
+<text x="40" y="164" fill="#152f45" font-size="17" font-weight="650">input</text>
+<text x="40" y="190" fill="#425e70" font-size="15" font-weight="450">app.js · L1297</text>
+<rect x="267" y="111" width="226" height="96" rx="6" fill="#e2ebf4"/>
+<text x="279" y="136" fill="#05635d" font-size="15" font-weight="650">처리</text>
+<text x="279" y="164" fill="#152f45" font-size="17" font-weight="650">JSON.stringify</text>
+<text x="279" y="190" fill="#425e70" font-size="15" font-weight="450">app.js · L71</text>
+<rect x="506" y="111" width="226" height="96" rx="6" fill="#deeeef"/>
+<text x="518" y="136" fill="#05635d" font-size="15" font-weight="650">저장</text>
+<text x="518" y="164" fill="#152f45" font-size="17" font-weight="650">localStorage</text>
+<text x="518" y="190" fill="#425e70" font-size="15" font-weight="450">app.js · L21</text>
+<rect x="745" y="111" width="226" height="96" rx="6" fill="#e2ebf4"/>
+<text x="757" y="136" fill="#05635d" font-size="15" font-weight="650">출력</text>
+<text x="757" y="164" fill="#152f45" font-size="17" font-weight="650">textContent</text>
+<text x="757" y="190" fill="#425e70" font-size="15" font-weight="450">app.js · L35</text>
+<text x="28" y="244" fill="#05635d" font-size="16" font-weight="650">02</text>
+<text x="75" y="244" fill="#152f45" font-size="19" font-weight="650">주요 구문 순서   /   app.js  ·  submitPassword</text>
+<path d="M164 267L164 465" stroke="#05635d" stroke-width="1.8"/>
+<text x="43" y="288" fill="#425e70" font-size="16" font-weight="450">L60</text>
+<path d="M165 282L244 282" stroke="#05635d" stroke-width="1.8"/>
+<path d="M244 282l-9 -5v10Z" fill="#05635d"/>
+<text x="186" y="277" fill="#05635d" font-size="12" font-weight="450">호출</text>
+<text x="266" y="288" fill="#152f45" font-size="17" font-weight="650">preventDefault()</text>
+<text x="43" y="321" fill="#425e70" font-size="16" font-weight="450">L68</text>
+<path d="M165 315L244 315" stroke="#05635d" stroke-width="1.8"/>
+<path d="M244 315l-9 -5v10Z" fill="#05635d"/>
+<text x="186" y="310" fill="#05635d" font-size="12" font-weight="450">호출</text>
+<text x="266" y="321" fill="#152f45" font-size="17" font-weight="650">fetch()</text>
+<text x="43" y="354" fill="#425e70" font-size="16" font-weight="450">L71</text>
+<path d="M165 348L244 348" stroke="#05635d" stroke-width="1.8"/>
+<path d="M244 348l-9 -5v10Z" fill="#05635d"/>
+<text x="186" y="343" fill="#05635d" font-size="12" font-weight="450">호출</text>
+<text x="266" y="354" fill="#152f45" font-size="17" font-weight="650">stringify()</text>
+<text x="43" y="387" fill="#425e70" font-size="16" font-weight="450">L73</text>
+<path d="M165 381L244 381" stroke="#05635d" stroke-width="1.8"/>
+<path d="M244 381l-9 -5v10Z" fill="#05635d"/>
+<text x="186" y="376" fill="#05635d" font-size="12" font-weight="450">호출</text>
+<text x="266" y="387" fill="#152f45" font-size="17" font-weight="650">json()</text>
+<text x="43" y="420" fill="#425e70" font-size="16" font-weight="450">L76</text>
+<path d="M165 414L244 414" stroke="#05635d" stroke-width="1.8"/>
+<path d="M244 414l-9 -5v10Z" fill="#05635d"/>
+<text x="186" y="409" fill="#05635d" font-size="12" font-weight="450">호출</text>
+<text x="266" y="420" fill="#152f45" font-size="17" font-weight="650">select()</text>
+<text x="43" y="453" fill="#425e70" font-size="16" font-weight="450">L86</text>
+<path d="M165 447L244 447" stroke="#05635d" stroke-width="1.8"/>
+<path d="M244 447l-9 -5v10Z" fill="#05635d"/>
+<text x="186" y="442" fill="#05635d" font-size="12" font-weight="450">호출</text>
+<text x="266" y="453" fill="#152f45" font-size="17" font-weight="650">showToast()</text>
+<path d="M28 483L972 483" stroke="#b8ccd5" stroke-width="1.8"/>
+<text x="28" y="517" fill="#05635d" font-size="16" font-weight="650">03</text>
+<text x="75" y="517" fill="#152f45" font-size="19" font-weight="650">변경할 파일과 이를 참조하는 파일</text>
+<rect x="28" y="530" width="361" height="50" rx="6" fill="#152f45"/>
+<text x="42" y="561" fill="white" font-size="17" font-weight="650">public/app.js</text>
+<path d="M389 555L414 555" stroke="#05635d" stroke-width="1.8"/>
+<path d="M414 555L414 555" stroke="#05635d" stroke-width="1.8"/>
+<path d="M414 555L535 555" stroke="#05635d" stroke-width="1.8"/>
+<path d="M535 555l-9 -5v10Z" fill="#05635d"/>
+<text x="552" y="560" fill="#152f45" font-size="16" font-weight="450">package.json</text>
+<text x="428" y="544" fill="#05635d" font-size="14" font-weight="450">영향 후보</text>
+<text x="28" y="616" fill="#05635d" font-size="16" font-weight="650">07</text>
+<text x="75" y="616" fill="#152f45" font-size="19" font-weight="650">빌드와 실행 설정 발췌</text>
+<text x="52" y="647" fill="#425e70" font-size="16" font-weight="450">package.json · L11</text>
+<text x="575" y="647" fill="#05635d" font-size="16" font-weight="650">npm run start</text>
+<text x="52" y="677" fill="#425e70" font-size="16" font-weight="450">package.json · L12</text>
+<text x="575" y="677" fill="#05635d" font-size="16" font-weight="650">npm run test</text>
+<text x="52" y="707" fill="#425e70" font-size="16" font-weight="450">package.json · L13</text>
+<text x="575" y="707" fill="#05635d" font-size="16" font-weight="650">npm run check</text>
+<path d="M28 745L972 745" stroke="#b8ccd5" stroke-width="1.8"/>
+<text x="32" y="777" fill="#425e70" font-size="16" font-weight="450">테스트 후보</text>
+<text x="32" y="811" fill="#152f45" font-size="24" font-weight="650">1</text>
+<text x="270" y="777" fill="#425e70" font-size="16" font-weight="450">순환 그룹</text>
+<text x="270" y="811" fill="#152f45" font-size="24" font-weight="650">0</text>
+<text x="508" y="777" fill="#425e70" font-size="16" font-weight="450">동일 파일 그룹</text>
+<text x="508" y="811" fill="#152f45" font-size="24" font-weight="650">0</text>
+<text x="746" y="777" fill="#425e70" font-size="16" font-weight="450">80줄 초과 함수</text>
+<text x="746" y="811" fill="#a44019" font-size="24" font-weight="650">34</text>
+<text x="30" y="846" fill="#425e70" font-size="16" font-weight="450">정적 분석 발췌 · 호출 순서는 분기, 비동기 실행과 중첩 호출에 따라 달라질 수 있습니다.</text>
+</svg>
