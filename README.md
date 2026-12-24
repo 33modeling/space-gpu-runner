@@ -6,6 +6,40 @@
 
 ---
 
+<!-- code-structure:begin -->
+## 코드 구조
+
+![space-gpu-runner · 코드 구조](./docs/code-structure.svg)
+
+[원본 SVG](./docs/code-structure.svg) · [분석 기준 `4906096526`](https://github.com/33modeling/space-gpu-runner/tree/4906096526d0a03bc317961b31b0366357f8bdda)
+
+<details>
+<summary>그림에 표시한 경로와 근거</summary>
+
+- [`package.json`](https://github.com/33modeling/space-gpu-runner/blob/4906096526d0a03bc317961b31b0366357f8bdda/package.json)
+  - [L11](https://github.com/33modeling/space-gpu-runner/blob/4906096526d0a03bc317961b31b0366357f8bdda/package.json#L11) 실행 → [`server.mjs`](https://github.com/33modeling/space-gpu-runner/blob/4906096526d0a03bc317961b31b0366357f8bdda/server.mjs)
+  - [L13](https://github.com/33modeling/space-gpu-runner/blob/4906096526d0a03bc317961b31b0366357f8bdda/package.json#L13) 실행 → [`public/app.js`](https://github.com/33modeling/space-gpu-runner/blob/4906096526d0a03bc317961b31b0366357f8bdda/public/app.js)
+  - [L13](https://github.com/33modeling/space-gpu-runner/blob/4906096526d0a03bc317961b31b0366357f8bdda/package.json#L13) 실행 → [`bin/gpu-ctl.mjs`](https://github.com/33modeling/space-gpu-runner/blob/4906096526d0a03bc317961b31b0366357f8bdda/bin/gpu-ctl.mjs)
+- [`public/app.js:2506`](https://github.com/33modeling/space-gpu-runner/blob/4906096526d0a03bc317961b31b0366357f8bdda/public/app.js#L2506) · [`saveConfig`](https://github.com/33modeling/space-gpu-runner/blob/4906096526d0a03bc317961b31b0366357f8bdda/public/app.js#L2506)
+  - [L2592](https://github.com/33modeling/space-gpu-runner/blob/4906096526d0a03bc317961b31b0366357f8bdda/public/app.js#L2592) 호출식 → [`api`](https://github.com/33modeling/space-gpu-runner/blob/4906096526d0a03bc317961b31b0366357f8bdda/public/app.js#L370)
+  - [L2605](https://github.com/33modeling/space-gpu-runner/blob/4906096526d0a03bc317961b31b0366357f8bdda/public/app.js#L2605) 호출식 → [`applyUiRefreshInterval`](https://github.com/33modeling/space-gpu-runner/blob/4906096526d0a03bc317961b31b0366357f8bdda/public/app.js#L123)
+  - [L2606](https://github.com/33modeling/space-gpu-runner/blob/4906096526d0a03bc317961b31b0366357f8bdda/public/app.js#L2606) 호출식 → [`getActiveSiteProfile`](https://github.com/33modeling/space-gpu-runner/blob/4906096526d0a03bc317961b31b0366357f8bdda/public/app.js#L159)
+- [`server.mjs:5710`](https://github.com/33modeling/space-gpu-runner/blob/4906096526d0a03bc317961b31b0366357f8bdda/server.mjs#L5710) · [`buildRunPayload`](https://github.com/33modeling/space-gpu-runner/blob/4906096526d0a03bc317961b31b0366357f8bdda/server.mjs#L5710)
+  - [L5711](https://github.com/33modeling/space-gpu-runner/blob/4906096526d0a03bc317961b31b0366357f8bdda/server.mjs#L5711) 호출식 → [`ensureGroupIdConfigured`](https://github.com/33modeling/space-gpu-runner/blob/4906096526d0a03bc317961b31b0366357f8bdda/server.mjs#L2954)
+  - [L5731](https://github.com/33modeling/space-gpu-runner/blob/4906096526d0a03bc317961b31b0366357f8bdda/server.mjs#L5731) 호출식 → [`normalizeExecutionCommand`](https://github.com/33modeling/space-gpu-runner/blob/4906096526d0a03bc317961b31b0366357f8bdda/server.mjs#L2979)
+  - [L5737](https://github.com/33modeling/space-gpu-runner/blob/4906096526d0a03bc317961b31b0366357f8bdda/server.mjs#L5737) 호출식 → [`extractItemsArray`](https://github.com/33modeling/space-gpu-runner/blob/4906096526d0a03bc317961b31b0366357f8bdda/server.mjs#L979)
+- [`bin/gpu-ctl.mjs:93`](https://github.com/33modeling/space-gpu-runner/blob/4906096526d0a03bc317961b31b0366357f8bdda/bin/gpu-ctl.mjs#L93) · [`main`](https://github.com/33modeling/space-gpu-runner/blob/4906096526d0a03bc317961b31b0366357f8bdda/bin/gpu-ctl.mjs#L93)
+  - [L94](https://github.com/33modeling/space-gpu-runner/blob/4906096526d0a03bc317961b31b0366357f8bdda/bin/gpu-ctl.mjs#L94) 호출식 → [`parseArgs`](https://github.com/33modeling/space-gpu-runner/blob/4906096526d0a03bc317961b31b0366357f8bdda/bin/gpu-ctl.mjs#L10)
+  - [L99](https://github.com/33modeling/space-gpu-runner/blob/4906096526d0a03bc317961b31b0366357f8bdda/bin/gpu-ctl.mjs#L99) 호출식 → [`printHelp`](https://github.com/33modeling/space-gpu-runner/blob/4906096526d0a03bc317961b31b0366357f8bdda/bin/gpu-ctl.mjs#L75)
+  - [L104](https://github.com/33modeling/space-gpu-runner/blob/4906096526d0a03bc317961b31b0366357f8bdda/bin/gpu-ctl.mjs#L104) 호출식 → [`apiCall`](https://github.com/33modeling/space-gpu-runner/blob/4906096526d0a03bc317961b31b0366357f8bdda/bin/gpu-ctl.mjs#L31)
+
+[docs/ARCHITECTURE.md](./docs/ARCHITECTURE.md) · [AGENTS.md](./AGENTS.md)
+
+표시한 버전에서 확인한 경로만 발췌했습니다. 실행 순서와 조건별 분기는 해당 줄에서 확인하세요.
+
+</details>
+<!-- code-structure:end -->
+
 ## 📚 엔지니어링 설계 및 테스트 문서 (Documentation Index)
 
 | 문서 | 설명 |
