@@ -46,6 +46,15 @@ npm run service:logs     # bash scripts/manage-service.sh logs
 4. 보고에 바뀐 점, 실행한 명령과 결과, 하지 못한 확인을 적었다.
 <!-- repo-navigation:end -->
 
+<!-- guide-maintenance:begin -->
+## 작업 지침을 갱신할 때
+
+- 화면과 동작을 연결하는 지점을 확인한다. 대표 항목을 열고 원래 목록으로 돌아왔을 때 선택 상태와 뒤로 가기가 의도한 대로 동작하는지 검사한다. (`public/index.html`, `public/app.js`, `public/style.css`)
+- `package.json`을 바꾸면 `npm test`의 실행 조건과 통과 기준을 확인한다. 원본과 생성물의 위치, 검증 명령, 배포 절차가 달라지면 이 문서도 고친다.
+- 디자인 시안을 적용할 때는 해당 `DESIGN.md`를 참고하고 시안 이름, 적용 화면, 휴대폰과 태블릿에서 확인할 동작을 여기에 적는다.
+- 새 저장소를 만들면 그 코드와 설정을 조사해 첫 커밋에 루트 `AGENTS.md`를 포함한다. 목적, 편집 원본과 생성물, 검증한 명령과 통과 기준, 해당하는 배포 절차를 적고 첫 푸시 후 원격 파일을 확인한다.
+<!-- guide-maintenance:end -->
+
 <!-- local-model:begin -->
 ## 로컬 모델에 맡겨 볼 일
 
