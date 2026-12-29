@@ -45,3 +45,21 @@ npm run service:logs     # bash scripts/manage-service.sh logs
 3. 커밋하고 push한 뒤 `git ls-remote origin HEAD`가 내 커밋과 같은지 확인했다.
 4. 보고에 바뀐 점, 실행한 명령과 결과, 하지 못한 확인을 적었다.
 <!-- repo-navigation:end -->
+
+<!-- local-model:begin -->
+## 로컬 모델에 맡겨 볼 일
+
+새 PC에서 Muse Glimmer 30B나 Qwen4-35B-A3B 같은 로컬 모델로 작업할 때 이 목록에서 고른다. 두 모델은 글과 이미지를 읽고 글만 쓴다. 이 저장소에서 돌려 본 기록은 아직 없으니(2026-12-29) 한 번에 한 가지만 맡기고, 위 규칙과 검사로 결과를 확인한다.
+
+- `bin/gpu-ctl.mjs`의 `parseArgs`에 값이 빠진 선택 항목을 넣는 시험을 `tests/run-tests.mjs`에 추가
+- `server.mjs`의 사이트별 자동화 규칙과 통계가 서로 섞이는 경우 점검
+- `docs/SOFTWARE_ARCHITECTURE_AND_DESIGN.md`의 API 목록과 `server.mjs`의 실제 주소 대조
+- `public/app.js`에서 서버가 오류를 돌려줄 때 화면에 이전 상태가 남는지 점검
+- `docs/TESTING_STRATEGY_AND_REPORT.md`의 시험 수와 이름을 `tests/run-tests.mjs`와 대조
+- 관제 화면 캡처에서 겹친 상태 표시와 잘린 작업 이름을 찾아 `public/style.css` 수정
+
+로컬 모델만으로 안 되는 일:
+
+- 실제 클러스터에서 작업 할당·승인·종료 확인
+- 토큰을 쓰는 요청과 작업 삭제의 사람 승인
+<!-- local-model:end -->
