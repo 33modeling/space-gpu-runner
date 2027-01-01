@@ -1,85 +1,92 @@
-<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="label" width="1000" height="870" viewBox="0 0 1000 870" font-family="DejaVu Sans Mono, Noto Sans CJK KR, monospace"><title id="label">space-gpu-runner · 유지보수 점검</title><rect width="100%" height="100%" rx="12" fill="#f4f8fa"/>
-<text x="28" y="40" fill="#152f45" font-size="23" font-weight="650">space-gpu-runner</text>
-<text x="797" y="39" fill="#425e70" font-size="17" font-weight="450">Git / f6928f7521</text>
-<path d="M28 60L972 60" stroke="#b8ccd5" stroke-width="1.8"/>
-<text x="28" y="94" fill="#05635d" font-size="16" font-weight="650">01</text>
-<text x="75" y="94" fill="#152f45" font-size="19" font-weight="650">입출력 관련 코드 위치</text>
-<rect x="28" y="111" width="226" height="96" rx="6" fill="#deeeef"/>
-<text x="40" y="136" fill="#05635d" font-size="15" font-weight="650">입력</text>
-<text x="40" y="164" fill="#152f45" font-size="17" font-weight="650">input</text>
-<text x="40" y="190" fill="#425e70" font-size="15" font-weight="450">app.js · L1297</text>
-<rect x="267" y="111" width="226" height="96" rx="6" fill="#e2ebf4"/>
-<text x="279" y="136" fill="#05635d" font-size="15" font-weight="650">처리</text>
-<text x="279" y="164" fill="#152f45" font-size="17" font-weight="650">JSON.stringify</text>
-<text x="279" y="190" fill="#425e70" font-size="15" font-weight="450">app.js · L71</text>
-<rect x="506" y="111" width="226" height="96" rx="6" fill="#deeeef"/>
-<text x="518" y="136" fill="#05635d" font-size="15" font-weight="650">저장</text>
-<text x="518" y="164" fill="#152f45" font-size="17" font-weight="650">localStorage</text>
-<text x="518" y="190" fill="#425e70" font-size="15" font-weight="450">app.js · L21</text>
-<rect x="745" y="111" width="226" height="96" rx="6" fill="#e2ebf4"/>
-<text x="757" y="136" fill="#05635d" font-size="15" font-weight="650">출력</text>
-<text x="757" y="164" fill="#152f45" font-size="17" font-weight="650">textContent</text>
-<text x="757" y="190" fill="#425e70" font-size="15" font-weight="450">app.js · L35</text>
-<text x="28" y="244" fill="#05635d" font-size="16" font-weight="650">02</text>
-<text x="75" y="244" fill="#152f45" font-size="19" font-weight="650">주요 구문 순서   /   app.js  ·  submitPassword</text>
-<path d="M164 267L164 465" stroke="#05635d" stroke-width="1.8"/>
-<text x="43" y="288" fill="#425e70" font-size="16" font-weight="450">L60</text>
-<path d="M165 282L244 282" stroke="#05635d" stroke-width="1.8"/>
-<path d="M244 282l-9 -5v10Z" fill="#05635d"/>
-<text x="186" y="277" fill="#05635d" font-size="12" font-weight="450">호출</text>
-<text x="266" y="288" fill="#152f45" font-size="17" font-weight="650">preventDefault()</text>
-<text x="43" y="321" fill="#425e70" font-size="16" font-weight="450">L68</text>
-<path d="M165 315L244 315" stroke="#05635d" stroke-width="1.8"/>
-<path d="M244 315l-9 -5v10Z" fill="#05635d"/>
-<text x="186" y="310" fill="#05635d" font-size="12" font-weight="450">호출</text>
-<text x="266" y="321" fill="#152f45" font-size="17" font-weight="650">fetch()</text>
-<text x="43" y="354" fill="#425e70" font-size="16" font-weight="450">L71</text>
-<path d="M165 348L244 348" stroke="#05635d" stroke-width="1.8"/>
-<path d="M244 348l-9 -5v10Z" fill="#05635d"/>
-<text x="186" y="343" fill="#05635d" font-size="12" font-weight="450">호출</text>
-<text x="266" y="354" fill="#152f45" font-size="17" font-weight="650">stringify()</text>
-<text x="43" y="387" fill="#425e70" font-size="16" font-weight="450">L73</text>
-<path d="M165 381L244 381" stroke="#05635d" stroke-width="1.8"/>
-<path d="M244 381l-9 -5v10Z" fill="#05635d"/>
-<text x="186" y="376" fill="#05635d" font-size="12" font-weight="450">호출</text>
-<text x="266" y="387" fill="#152f45" font-size="17" font-weight="650">json()</text>
-<text x="43" y="420" fill="#425e70" font-size="16" font-weight="450">L76</text>
-<path d="M165 414L244 414" stroke="#05635d" stroke-width="1.8"/>
-<path d="M244 414l-9 -5v10Z" fill="#05635d"/>
-<text x="186" y="409" fill="#05635d" font-size="12" font-weight="450">호출</text>
-<text x="266" y="420" fill="#152f45" font-size="17" font-weight="650">select()</text>
-<text x="43" y="453" fill="#425e70" font-size="16" font-weight="450">L86</text>
-<path d="M165 447L244 447" stroke="#05635d" stroke-width="1.8"/>
-<path d="M244 447l-9 -5v10Z" fill="#05635d"/>
-<text x="186" y="442" fill="#05635d" font-size="12" font-weight="450">호출</text>
-<text x="266" y="453" fill="#152f45" font-size="17" font-weight="650">showToast()</text>
-<path d="M28 483L972 483" stroke="#b8ccd5" stroke-width="1.8"/>
-<text x="28" y="517" fill="#05635d" font-size="16" font-weight="650">03</text>
-<text x="75" y="517" fill="#152f45" font-size="19" font-weight="650">변경할 파일과 이를 참조하는 파일</text>
-<rect x="28" y="530" width="361" height="50" rx="6" fill="#152f45"/>
-<text x="42" y="561" fill="white" font-size="17" font-weight="650">public/app.js</text>
-<path d="M389 555L414 555" stroke="#05635d" stroke-width="1.8"/>
-<path d="M414 555L414 555" stroke="#05635d" stroke-width="1.8"/>
-<path d="M414 555L535 555" stroke="#05635d" stroke-width="1.8"/>
-<path d="M535 555l-9 -5v10Z" fill="#05635d"/>
-<text x="552" y="560" fill="#152f45" font-size="16" font-weight="450">package.json</text>
-<text x="428" y="544" fill="#05635d" font-size="14" font-weight="450">영향 후보</text>
-<text x="28" y="616" fill="#05635d" font-size="16" font-weight="650">07</text>
-<text x="75" y="616" fill="#152f45" font-size="19" font-weight="650">빌드와 실행 설정 발췌</text>
-<text x="52" y="647" fill="#425e70" font-size="16" font-weight="450">package.json · L11</text>
-<text x="575" y="647" fill="#05635d" font-size="16" font-weight="650">npm run start</text>
-<text x="52" y="677" fill="#425e70" font-size="16" font-weight="450">package.json · L12</text>
-<text x="575" y="677" fill="#05635d" font-size="16" font-weight="650">npm run test</text>
-<text x="52" y="707" fill="#425e70" font-size="16" font-weight="450">package.json · L13</text>
-<text x="575" y="707" fill="#05635d" font-size="16" font-weight="650">npm run check</text>
-<path d="M28 745L972 745" stroke="#b8ccd5" stroke-width="1.8"/>
-<text x="32" y="777" fill="#425e70" font-size="16" font-weight="450">테스트 후보</text>
-<text x="32" y="811" fill="#152f45" font-size="24" font-weight="650">1</text>
-<text x="270" y="777" fill="#425e70" font-size="16" font-weight="450">순환 그룹</text>
-<text x="270" y="811" fill="#152f45" font-size="24" font-weight="650">0</text>
-<text x="508" y="777" fill="#425e70" font-size="16" font-weight="450">동일 파일 그룹</text>
-<text x="508" y="811" fill="#152f45" font-size="24" font-weight="650">0</text>
-<text x="746" y="777" fill="#425e70" font-size="16" font-weight="450">80줄 초과 함수</text>
-<text x="746" y="811" fill="#a44019" font-size="24" font-weight="650">34</text>
-<text x="30" y="846" fill="#425e70" font-size="16" font-weight="450">정적 분석 발췌 · 호출 순서는 분기, 비동기 실행과 중첩 호출에 따라 달라질 수 있습니다.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="904" viewBox="0 0 960 904" role="img" aria-labelledby="title desc">
+<title id="title">space-gpu-runner · 소스에서 확인한 구조</title>
+<desc id="desc">public/app.js · submitPassword · preventDefault L60, fetch L68, stringify L71, json L73, select L76, showToast L86 | 입력 · input · public/app.js:1297 | 통신 · fetch · public/app.js:68 | 서버 · createServer · server.mjs:8428 | 저장 · localStorage · public/app.js:21 | 출력 · textContent · public/app.js:35 | 화면 · document.getElementById · public/app.js:33 | public/app.js · 1 | server.mjs · 1 | bin/gpu-ctl.mjs · 1 | scripts/manage-service.sh · 1</desc>
+<rect width="960" height="904" fill="#f7fafc"/>
+<text x="25" y="106" font-family="DejaVu Sans,Noto Sans CJK KR,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#112b41">소스에 적힌 순서</text>
+<text x="934" y="106" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="16" font-weight="400" text-anchor="end" fill="#435d70">public/app.js:59</text>
+<rect x="24" y="125" width="302" height="264" rx="10" fill="#112b41" stroke="none"/>
+<text x="42" y="263" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="19" font-weight="700" text-anchor="start" fill="#ffffff">submitPassword</text>
+<path d="M326 257H359" fill="none" stroke="#1557a2" stroke-width="2" stroke-linejoin="round"/>
+<rect x="353" y="143" width="12" height="12" rx="6" fill="#1557a2" stroke="none"/>
+<rect x="378" y="131" width="558" height="37" rx="6" fill="#e4eff9" stroke="none"/>
+<text x="395" y="155" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="16" font-weight="700" text-anchor="start" fill="#1557a2">L60</text>
+<text x="490" y="155" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#112b41">preventDefault</text>
+<path d="M359 149V192" fill="none" stroke="#1557a2" stroke-width="2" stroke-linejoin="round"/>
+<rect x="353" y="186" width="12" height="12" rx="6" fill="#1557a2" stroke="none"/>
+<rect x="378" y="174" width="558" height="37" rx="6" fill="#ffffff" stroke="none"/>
+<text x="395" y="198" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="16" font-weight="700" text-anchor="start" fill="#1557a2">L68</text>
+<text x="490" y="198" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#112b41">fetch</text>
+<path d="M359 192V235" fill="none" stroke="#1557a2" stroke-width="2" stroke-linejoin="round"/>
+<rect x="353" y="229" width="12" height="12" rx="6" fill="#1557a2" stroke="none"/>
+<rect x="378" y="217" width="558" height="37" rx="6" fill="#e4eff9" stroke="none"/>
+<text x="395" y="241" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="16" font-weight="700" text-anchor="start" fill="#1557a2">L71</text>
+<text x="490" y="241" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#112b41">stringify</text>
+<path d="M359 235V278" fill="none" stroke="#1557a2" stroke-width="2" stroke-linejoin="round"/>
+<rect x="353" y="272" width="12" height="12" rx="6" fill="#1557a2" stroke="none"/>
+<rect x="378" y="260" width="558" height="37" rx="6" fill="#ffffff" stroke="none"/>
+<text x="395" y="284" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="16" font-weight="700" text-anchor="start" fill="#1557a2">L73</text>
+<text x="490" y="284" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#112b41">json</text>
+<path d="M359 278V321" fill="none" stroke="#1557a2" stroke-width="2" stroke-linejoin="round"/>
+<rect x="353" y="315" width="12" height="12" rx="6" fill="#1557a2" stroke="none"/>
+<rect x="378" y="303" width="558" height="37" rx="6" fill="#e4eff9" stroke="none"/>
+<text x="395" y="327" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="16" font-weight="700" text-anchor="start" fill="#1557a2">L76</text>
+<text x="490" y="327" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#112b41">select</text>
+<path d="M359 321V364" fill="none" stroke="#1557a2" stroke-width="2" stroke-linejoin="round"/>
+<rect x="353" y="358" width="12" height="12" rx="6" fill="#1557a2" stroke="none"/>
+<rect x="378" y="346" width="558" height="37" rx="6" fill="#ffffff" stroke="none"/>
+<text x="395" y="370" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="16" font-weight="700" text-anchor="start" fill="#1557a2">L86</text>
+<text x="490" y="370" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#112b41">showToast</text>
+<text x="25" y="429" font-family="DejaVu Sans,Noto Sans CJK KR,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#112b41">기능별 코드 위치</text>
+<rect x="24" y="448" width="450" height="70" rx="10" fill="#ffffff" stroke="#c7d6e0"/>
+<rect x="24" y="448" width="110" height="70" rx="10" fill="#daefe9" stroke="none"/>
+<text x="79" y="489" font-family="DejaVu Sans,Noto Sans CJK KR,Apple SD Gothic Neo,sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#006858">입력</text>
+<text x="150" y="475" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#112b41">input</text>
+<text x="150" y="499" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="15" font-weight="400" text-anchor="start" fill="#435d70">public/app.js:1297</text>
+<rect x="486" y="448" width="450" height="70" rx="10" fill="#ffffff" stroke="#c7d6e0"/>
+<rect x="486" y="448" width="110" height="70" rx="10" fill="#daefe9" stroke="none"/>
+<text x="541" y="489" font-family="DejaVu Sans,Noto Sans CJK KR,Apple SD Gothic Neo,sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#006858">통신</text>
+<text x="612" y="475" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#112b41">fetch</text>
+<text x="612" y="499" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="15" font-weight="400" text-anchor="start" fill="#435d70">public/app.js:68</text>
+<rect x="24" y="527" width="450" height="70" rx="10" fill="#ffffff" stroke="#c7d6e0"/>
+<rect x="24" y="527" width="110" height="70" rx="10" fill="#daefe9" stroke="none"/>
+<text x="79" y="568" font-family="DejaVu Sans,Noto Sans CJK KR,Apple SD Gothic Neo,sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#006858">서버</text>
+<text x="150" y="554" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#112b41">createServer</text>
+<text x="150" y="578" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="15" font-weight="400" text-anchor="start" fill="#435d70">server.mjs:8428</text>
+<rect x="486" y="527" width="450" height="70" rx="10" fill="#ffffff" stroke="#c7d6e0"/>
+<rect x="486" y="527" width="110" height="70" rx="10" fill="#daefe9" stroke="none"/>
+<text x="541" y="568" font-family="DejaVu Sans,Noto Sans CJK KR,Apple SD Gothic Neo,sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#006858">저장</text>
+<text x="612" y="554" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#112b41">localStorage</text>
+<text x="612" y="578" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="15" font-weight="400" text-anchor="start" fill="#435d70">public/app.js:21</text>
+<rect x="24" y="606" width="450" height="70" rx="10" fill="#ffffff" stroke="#c7d6e0"/>
+<rect x="24" y="606" width="110" height="70" rx="10" fill="#daefe9" stroke="none"/>
+<text x="79" y="647" font-family="DejaVu Sans,Noto Sans CJK KR,Apple SD Gothic Neo,sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#006858">출력</text>
+<text x="150" y="633" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#112b41">textContent</text>
+<text x="150" y="657" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="15" font-weight="400" text-anchor="start" fill="#435d70">public/app.js:35</text>
+<rect x="486" y="606" width="450" height="70" rx="10" fill="#ffffff" stroke="#c7d6e0"/>
+<rect x="486" y="606" width="110" height="70" rx="10" fill="#daefe9" stroke="none"/>
+<text x="541" y="647" font-family="DejaVu Sans,Noto Sans CJK KR,Apple SD Gothic Neo,sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#006858">화면</text>
+<text x="612" y="633" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#112b41">document.getElementById</text>
+<text x="612" y="657" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="15" font-weight="400" text-anchor="start" fill="#435d70">public/app.js:33</text>
+<text x="25" y="717" font-family="DejaVu Sans,Noto Sans CJK KR,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#112b41">이 파일을 직접 참조하는 파일 수</text>
+<text x="25" y="755" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="16" font-weight="700" text-anchor="start" fill="#112b41">public/app.js</text>
+<rect x="492" y="739" width="377" height="17" rx="4" fill="#e0e8ee" stroke="none"/>
+<rect x="492" y="739" width="377" height="17" rx="4" fill="#1557a2" stroke="none"/>
+<text x="932" y="755" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="end" fill="#1557a2">1</text>
+<text x="25" y="792" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="16" font-weight="700" text-anchor="start" fill="#112b41">server.mjs</text>
+<rect x="492" y="776" width="377" height="17" rx="4" fill="#e0e8ee" stroke="none"/>
+<rect x="492" y="776" width="377" height="17" rx="4" fill="#1557a2" stroke="none"/>
+<text x="932" y="792" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="end" fill="#1557a2">1</text>
+<text x="25" y="829" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="16" font-weight="700" text-anchor="start" fill="#112b41">bin/gpu-ctl.mjs</text>
+<rect x="492" y="813" width="377" height="17" rx="4" fill="#e0e8ee" stroke="none"/>
+<rect x="492" y="813" width="377" height="17" rx="4" fill="#1557a2" stroke="none"/>
+<text x="932" y="829" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="end" fill="#1557a2">1</text>
+<text x="25" y="866" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="16" font-weight="700" text-anchor="start" fill="#112b41">scripts/manage-service.sh</text>
+<rect x="492" y="850" width="377" height="17" rx="4" fill="#e0e8ee" stroke="none"/>
+<rect x="492" y="850" width="377" height="17" rx="4" fill="#1557a2" stroke="none"/>
+<text x="932" y="866" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="end" fill="#1557a2">1</text>
+<rect x="0" y="0" width="960" height="67" rx="0" fill="#112b41" stroke="none"/>
+<rect x="23" y="19" width="5" height="29" rx="2" fill="#4bd6c7" stroke="none"/>
+<text x="42" y="42" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="23" font-weight="700" text-anchor="start" fill="#ffffff">space-gpu-runner</text>
+<text x="935" y="41" font-family="DejaVu Sans,Noto Sans CJK KR,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" text-anchor="end" fill="#ddf7f4">소스에서 확인한 구조</text>
+<path d="M24 889H936" fill="none" stroke="#c7d6e0" stroke-width="1" stroke-linejoin="round"/>
 </svg>
